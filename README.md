@@ -32,4 +32,4 @@ Python (pandas, requests), PostgreSQL, SQL, Streamlit (all free)
 Department of Water and Sanitation, Weekly State of Dams report (dws.gov.za)
 
 ## Dashboard
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
